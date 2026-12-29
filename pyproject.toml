@@ -65,6 +65,10 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["src/pycharting"]
 
+[tool.rhiza-task]
+# The rhiza-task version used here defaults to 0.6.0; drop this pin once its default has caught up.
+pytest-rhiza = "pytest-rhiza==0.9.0"
+
 [tool.bumpversion]
 # bump-my-version searches .bumpversion.toml, .bumpversion.cfg, setup.cfg and
 # pyproject.toml, in that order, and stops at the first hit. Without a table in
