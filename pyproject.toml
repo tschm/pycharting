@@ -69,6 +69,12 @@ packages = ["src/pycharting"]
 # The rhiza-task version used here defaults to 0.6.0; drop this pin once its default has caught up.
 pytest-rhiza = "pytest-rhiza==0.9.0"
 
+# pandas is BSD-3-Clause, but its License metadata is the whole bundled licence text. That
+# includes the Python licence, which only says that it is compatible with the GPL. The
+# partial-match scan trips over the word, so exempt pandas by name and leave the fail-on
+# list as it is.
+license-ignore-packages = ["pandas"]
+
 [tool.bumpversion]
 # bump-my-version searches .bumpversion.toml, .bumpversion.cfg, setup.cfg and
 # pyproject.toml, in that order, and stops at the first hit. Without a table in
